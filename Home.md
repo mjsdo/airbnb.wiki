@@ -1,1 +1,89 @@
-Welcome to the airbnb wiki!
+## Team-20's Airbnb 프로젝트 소개
+
+## 👪 팀원 소개
+
+### 🙋‍♂️ ikjo(https://github.com/ikjo93)
+> 조급하지 않기!!
+
+### 🙋‍♂️ 콜라()
+> 
+
+### 🙋‍♀️ S()
+> 
+
+## 🎄 Ground Rule
++ 재밌고 즐겁게하자!! 😁
++ 적극적으로 소통하기!! 😀
++ 가급적 지각하지 않기 😋
+
+## 🎁 Working Time
+### 월/화/수/목/금
++ 10:00 ~ 10:15 아이스 브레이킹
++ 10:15 ~ 10:30 오늘 할 일 정리
++ 10:30 ~ 17:00 미션 구현 및 학습(BE, FE 각자)
+  + 중간에 마스터 클래스 강의 별도 
++ 17:00 ~ 17:45 진행상황, 계획 공유
++ 17:45 ~ 18:00 일일 회고
+#### ※ 위 변경사항은 팀원과 협의하여 탄력적으로 조정 가능
+
+## 🔧 브랜치 전략
++ team-20: 배포 브랜치
++ dev-BE: BE 개발 브랜치
++ dev-FE: FE 개발 브랜치
+
+## 🎉 Commit Rule
++ init : 프로젝트 초기 설정
++ feat : 새로운 기능 추가
++ fix : 버그 수정
++ refactor : 코드 리팩토링
++ style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
++ test : 테스트 코드
++ docs : 문서 수정
++ chore : 빌드 업무 수정, 패키지 매니저 수정
+
+---
+
+### 🔧 프로젝트 역할 구성
+
++ 🎃 BE
+  + DataBase 설계 및 관리
+  + Spring Boot Web App 개발
+  + API 설계
+  + 웹 앱 구동 테스트(로컬 환경) 및 배포(AWS)
+  + 관련 문서 작성
++ 🎨 FE
+  + (작성 대기)
+  + (작성 대기)
+
+---
+
+### 🔑 프로젝트 버전 관리
+
+<details>
+<summary>백엔드(스프링 부트) 프로젝트 버전</summary>
+
+```
+Project Build Tool : Gradle
+Spring Boot : 2.6.6 Version
+Language : Java 11
+Packaging : Jar
+Dependencies : Spring Web, Spring Data JDBC, Lombok, MySQL Driver
+IDE : IntelliJ
+Database : MySQL
+```
+
+</details>
+
+---
+
+### ⭐ 프로젝트 아키텍쳐
+> 
+
+---
+
+### 🛠 백엔드 관련 문서
+
++ <a href="https://near-snipe-0de.notion.site/API-Description-e5e0d32703af45cabe1a5d638037047e">API 명세서 확인하기(클릭)</a><br/>
++ <a href="https://near-snipe-0de.notion.site/ERD-f36b8ca1388a418eb5134ce5267a7da9">데이터 베이스 ERD 확인하기(클릭)</a><br/>
+※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
+

@@ -63,10 +63,10 @@
 
 ```
 Project Build Tool : Gradle
-Spring Boot : 2.6.6 Version
+Spring Boot : 2.7.0 Version
 Language : Java 11
 Packaging : Jar
-Dependencies : Spring Web, Spring Data JDBC, Lombok, MySQL Driver
+Dependencies : Spring Web, Spring Data JPA, Lombok, MySQL Driver, Spring Boot DevTools
 IDE : IntelliJ
 Database : MySQL
 ```

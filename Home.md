@@ -2,13 +2,13 @@
 
 ### 👪 팀원 소개
 
-#### 🙋‍♂️ ikjo(https://github.com/ikjo93)
++ 🙋‍♂️ ikjo(https://github.com/ikjo93)
 > 조급하지 않기!!
 
-#### 🙋‍♂️ 콜라 ([GitHub](https://github.com/bcad1591))
++ 🙋‍♂️ 콜라 ([GitHub](https://github.com/bcad1591))
 > 3주동안 열심히 해서 많이 배워가고 싶어요~
 
-#### 🙋‍♀️ S()
++ 🙋‍♀️ S()
 > (작성 대기)
 
 ### 🎄 Ground Rule

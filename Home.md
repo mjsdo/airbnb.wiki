@@ -75,14 +75,12 @@ Database : MySQL
 
 ---
 
-### ⭐ 프로젝트 아키텍쳐
-> 
-
----
-
 ### 🛠 백엔드 관련 문서
 
 + <a href="https://near-snipe-0de.notion.site/API-Description-094e9cd17eaa4c3d89e8c9966fd6d8a5">API 명세서 확인하기(클릭)</a><br/>
-+ <a href="https://near-snipe-0de.notion.site/ERD-f36b8ca1388a418eb5134ce5267a7da9">데이터 베이스 ERD 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
 
+---
+
+### ⭐ 데이터 베이스 ERD
+> ![image](https://user-images.githubusercontent.com/82401504/170532752-c9123e86-ede3-4307-a8f9-cc0ceebf0acb.png)

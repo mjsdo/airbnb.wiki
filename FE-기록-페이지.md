@@ -90,7 +90,7 @@ interface PickedDateUnits {
 ☑ 정렬된 데이터가 아니라면 정렬 (백엔드에서 정렬해주면 이 과정 생략) ->  
 ☑ 해당 배열을 인덱싱으로 접근하여 `data[0].x * factor`값과 `data[length-1].x * factor`값을 얻은 뒤 차이만큼을 캔버스의 `width`로 설정한다. `offset`은 `data[0].x * factor`값이 될 것이다. ->  
 ☑ 해당 배열을 `map`으로 순회하며 `{ x: data[i].x * factor - offset, y: CANVAS_HEIGHT - data[i].y }`으로 매핑한 배열을 얻음 ->  
-☑ 캔버스에 그림 ->  
+☑ 캔버스에 그림 (캔버스 내부에서 좌표값을 조절하지 않음. 무조건 정규화 이후에 캔버스에 데이터를 넘겨주기) ->  
 ☑ `input`값의 최소, 최대 설정 ->  
 ☑ `input`의 실제값은 역으로 `(inputValue + offset) / factor`로 구한다.
 

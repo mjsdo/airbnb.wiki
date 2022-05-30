@@ -89,7 +89,7 @@ interface PickedDateUnits {
 - `fetch`로 데이터를 받는다 -> 정렬된 데이터가 아니라면 정렬 (백엔드에서 정렬해주면 이 과정 생략) -> 해당 배열을 인덱싱으로 접근하여 `data[0].x * factor`값과 `data[length-1].x * factor`값을 얻은 뒤 차이만큼을 캔버스의 `width`로 설정한다. `offset`은 `data[0].x * factor`값이 될 것이다. -> 해당 배열을 `map`으로 순회하며 `data[i].x * factor - offset`으로 매핑한 배열을 얻음 -> 캔버스에 그림 -> `input`값의 최소, 최대 설정 -> `input`의 실제값은 역으로 `(inputValue + offset) / factor`로 구한다.
 
 - ### 구현 결과
-![canvas](https://user-images.githubusercontent.com/79135734/170981836-90122afd-501b-45b9-af21-2521f1d32166.gif)
+![chart](https://user-images.githubusercontent.com/79135734/171047413-53f27be8-a426-46b4-a3a5-614972866240.gif)
 
 <br />
 

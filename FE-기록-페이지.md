@@ -27,6 +27,7 @@ Airbnb프로젝트를 진행하면서 겪었던 고민사항들을 기록하는 
 - 🟥만약 `npm`패키지를 웹팩으로 번들링하여 생성하는 경우, `babel-loader`를 사용하면 `tsconfig.json`에 `declaration: true`설정을 했다고 하더라도 `*.d.ts`파일이 생성되지 않음.
 - 🟥따라서 웹팩을 사용하는 경우, 반드시 `ts-loader`를 사용해야 한다. `tsconfig.json`에 `declaration: true`옵션도 필수로 추가해야함.
 
+- 🤡라이브러리 배포에는 `roll-up`번들러를 많이 사용한다고 한다. `roll-up`의 장점, `webpack`과의 차이점 찾아보기.
 <br />
 
 ## ✅`Date Picker`

@@ -53,3 +53,11 @@ interface PickedDateUnits {
   secondPickedDateUnit: PickedDateUnit;
 }
 ``` 
+
+- ### `deploy`
+   - ### **[GitHub](https://github.com/bcad1591/react-date-picker)**
+   - ### **[npm](https://www.npmjs.com/package/@bcad1591/react-date-picker)**
+
+<br />
+
+## ✅`Range Slider`

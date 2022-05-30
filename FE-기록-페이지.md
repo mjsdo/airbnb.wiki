@@ -30,6 +30,11 @@ Airbnb프로젝트를 진행하면서 겪었던 고민사항들을 기록하는 
 <br />
 
 ## ✅`Date Picker`
+- 설계
+ 
+  ![캡처](https://user-images.githubusercontent.com/79135734/170980569-8c5d3639-5f0b-44c8-a1b5-8d8c91c5c10a.PNG)
+
+
 - 고유 기능은 날짜를 선택하면 해당 데이터를 컨텍스트에 저장하는 것이다.
 - 스타일은 강제 고정 (airbnb style, no slider)
 - `Provider`의 `option props`는 `disablePreviousDays`이고, 해당 값이 `true`라면 현재 날짜 이전 날짜는 선택할 수 없게된다.
@@ -62,6 +67,7 @@ interface PickedDateUnits {
 - ### ☑`deploy`
    - ### **[GitHub](https://github.com/bcad1591/react-date-picker)**
    - ### **[npm](https://www.npmjs.com/package/@bcad1591/react-date-picker)**
+   - 데모는 위 링크에서 확인
 
 <br />
 

@@ -26,3 +26,29 @@ Airbnb프로젝트를 진행하면서 겪었던 고민사항들을 기록하는 
 
 - 🟥만약 `npm`패키지를 웹팩으로 번들링하여 생성하는 경우, `babel-loader`를 사용하면 `tsconfig.json`에 `declaration: true`설정을 했다고 하더라도 `*.d.ts`파일이 생성되지 않음.
 - 🟥따라서 웹팩을 사용하는 경우, 반드시 `ts-loader`를 사용해야 한다. `tsconfig.json`에 `declaration: true`옵션도 필수로 추가해야함.
+
+<br />
+
+## ✅Date Picker
+- 고유 기능은 날짜를 선택하면 해당 데이터를 컨텍스트에 저장하는 것이다.
+- 첫번째 선택은 첫번째 날짜에 기록된다.
+- 두번째 선택은 첫번째 날짜보다 이전 날짜라면, 첫번째 날짜와 뒤바뀌고, 첫번째 날짜보다 이후 날짜라면 그대로 기록된다.
+  - 예시: `1.2.`를 첫번째 날짜로 선택한 경우, 두번째 날짜로 `1.1`을 선택하면, 첫번째 날짜가 `1.1.`이 되고, 두번째 날짜가 `1.2.`가 된다.
+  - 예시: `1.2.`를 첫번째 날짜로 선택한 경우, 두번째 날짜로 `1.3`을 선택하면, 첫번째 날짜가 `1.2.`가 되고, 두번째 날짜가 `1.3.`이 된다.
+- 커스텀 훅으로 제공할 예정인 기능은 다음과 같다.
+  - 아래 기능들을 사용하기 위한 `Provider`
+  - 선택된 날짜 객체
+  - 선택된 날짜 객체를 Date객체로 변환한 객체
+  - 선택된 날짜 객체를 리셋하는 함수
+```ts
+interface PickedDateUnit {
+  year: number;
+  month: number;
+  day: number;
+}
+
+interface PickedDateUnits {
+  firstPickedDateUnit: PickedDateUnit;
+  secondPickedDateUnit: PickedDateUnit;
+}
+``` 

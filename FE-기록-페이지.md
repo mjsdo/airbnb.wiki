@@ -72,3 +72,24 @@ interface PickedDateUnits {
 <br />
 
 ## ✅`Range Slider`
+- `svg` vs `canvas` 차이점을 알기
+- `canvas`는 일단 픽셀그래픽이라 화질은 구리다. 안티 앨리어싱 처리도 없는것 같다. (찾아보기)
+  - 대신 여러번 렌더링 되는것에 매우 강점을 가진다.
+  - `Range Input`값을 바꿀 때마다 렌더링이 다시되어야 하므로, `svg`보단 `canvas`를 선택하기로 결정했다. 
+- `svg`는 정적 아이콘이나 이미지등에 유리하며, 여러번 렌더링 된다면 성능상 문제가 생긴다. 대신 벡터그래픽이라 확대하든 축소하든 다시 계산되어 그려지므로 화질이 유지된다. 
+- `canvas`의 초기화 방법, `rect`, `path`, 베지어 곡선에 대해 공부한 뒤 구현하였다.
+- 처음에는 베지어 곡선의 제어점을 임의로 지정하였는데, 좀 아닌것 같아서, 공식을 구글링하였다.
+- `canvas`의 `width`와 `canvas style`의 `width`는 다르다는게 중요. 
+
+- ### 설계
+![img](https://user-images.githubusercontent.com/79135734/170981486-a3cee290-198f-4203-b33a-19c0d3454345.png)
+- 시작점에 따라 `offset`을 설정하여 기존 좌표에서 빼주기
+- 단위가 너무 크기 때문에, `scale down`을 위한 `factor`추가 (1000으로 생각중)
+- `fetch`로 데이터를 받는다 -> 정렬된 데이터가 아니라면 정렬 (백엔드에서 정렬해주면 이 과정 생략) -> 해당 배열을 인덱싱으로 접근하여 `data[0].x * factor`값과 `data[length-1].x * factor`값을 얻은 뒤 차이만큼을 캔버스의 `width`로 설정한다. `offset`은 `data[0].x`값이 될 것이다. -> 해당 배열을 `map`으로 순회하며 `data[i].x * factor - offset`으로 매핑한 배열을 얻음 -> 캔버스에 그림 -> `input`값의 최소, 최대 설정 -> `input`의 실제값은 역으로 `(inputValue + offset) / factor`로 구한다.
+
+- ### 구현 결과
+![canvas](https://user-images.githubusercontent.com/79135734/170981836-90122afd-501b-45b9-af21-2521f1d32166.gif)
+
+<br />
+
+<br />

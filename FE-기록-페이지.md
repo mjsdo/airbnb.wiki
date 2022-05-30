@@ -86,7 +86,7 @@ interface PickedDateUnits {
 ![img](https://user-images.githubusercontent.com/79135734/170981486-a3cee290-198f-4203-b33a-19c0d3454345.png)
 - 시작점에 따라 `offset`을 설정하여 기존 좌표에서 빼주기
 - 단위가 너무 크기 때문에, `scale down`을 위한 `factor`추가 (1000으로 생각중)
-- `fetch`로 데이터를 받는다 -> 정렬된 데이터가 아니라면 정렬 (백엔드에서 정렬해주면 이 과정 생략) -> 해당 배열을 인덱싱으로 접근하여 `data[0].x * factor`값과 `data[length-1].x * factor`값을 얻은 뒤 차이만큼을 캔버스의 `width`로 설정한다. `offset`은 `data[0].x`값이 될 것이다. -> 해당 배열을 `map`으로 순회하며 `data[i].x * factor - offset`으로 매핑한 배열을 얻음 -> 캔버스에 그림 -> `input`값의 최소, 최대 설정 -> `input`의 실제값은 역으로 `(inputValue + offset) / factor`로 구한다.
+- `fetch`로 데이터를 받는다 -> 정렬된 데이터가 아니라면 정렬 (백엔드에서 정렬해주면 이 과정 생략) -> 해당 배열을 인덱싱으로 접근하여 `data[0].x * factor`값과 `data[length-1].x * factor`값을 얻은 뒤 차이만큼을 캔버스의 `width`로 설정한다. `offset`은 `data[0].x * factor`값이 될 것이다. -> 해당 배열을 `map`으로 순회하며 `data[i].x * factor - offset`으로 매핑한 배열을 얻음 -> 캔버스에 그림 -> `input`값의 최소, 최대 설정 -> `input`의 실제값은 역으로 `(inputValue + offset) / factor`로 구한다.
 
 - ### 구현 결과
 ![canvas](https://user-images.githubusercontent.com/79135734/170981836-90122afd-501b-45b9-af21-2521f1d32166.gif)

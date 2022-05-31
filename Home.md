@@ -51,8 +51,7 @@
   + 웹 앱 구동 테스트(로컬 환경) 및 배포(AWS)
   + 관련 문서 작성
 + 🎨 FE
-  + (작성 대기)
-  + (작성 대기)
+  + [이곳](https://github.com/bcad1591/airbnb/wiki/FE-%EA%B8%B0%EB%A1%9D-%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 ---
 

@@ -116,3 +116,16 @@ interface Options {
 ![chart](https://user-images.githubusercontent.com/79135734/171047413-53f27be8-a426-46b4-a3a5-614972866240.gif)
 
 <br />
+
+## ✅검색바가 사용하는 컨텍스트
+![context](https://user-images.githubusercontent.com/79135734/171093030-79d0bf07-681d-4541-9df0-adf69a55b6b3.PNG)
+
+- 너무 컨텍스트가 많은것 같은데 이래도 괜찮은지 모르겠다.
+- ☑Context2-1, Context2-2
+  - 요금창을 클릭했을 때 FETCH를 보내서 받아온다. (체크인과 체크아웃을 설정하자 마자 받아오는 방법도 있을 듯)
+  - 2-1은 계속 변화하는 데이터. `Fetch Data`에 따라 MIN, MAX값이 달라진다.
+  - 2-2는 `Check in`과 `Check out`데이터에 따라 `Fetch Data`가 결정되면 더 이상 바뀌지 않는 `Read Only Data`이다.
+  - 만약, 체크인, 체크아웃이 둘 다 `null`이라면, 둘 다 오늘날짜로 선택된다.
+
+- ☑Context3
+  - 어떤 인원을 선택하든 어른 1명은 무조건 포함된다.

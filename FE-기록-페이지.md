@@ -121,7 +121,7 @@ interface Options {
 <br />
 
 ## ✅검색바가 사용하는 컨텍스트
-![context](https://user-images.githubusercontent.com/79135734/171093030-79d0bf07-681d-4541-9df0-adf69a55b6b3.PNG)
+![Context](https://user-images.githubusercontent.com/79135734/171501437-2189e07a-be3f-44f5-8bec-dc2d923bad79.PNG)
 
 - 너무 컨텍스트가 많은것 같은데 이래도 괜찮은지 모르겠다.
 - ☑Context2-1, Context2-2

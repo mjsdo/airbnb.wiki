@@ -121,7 +121,7 @@ interface Options {
 <br />
 
 ## ✅검색바가 사용하는 컨텍스트
-![Context](https://user-images.githubusercontent.com/79135734/171501437-2189e07a-be3f-44f5-8bec-dc2d923bad79.PNG)
+![context](https://user-images.githubusercontent.com/79135734/171509674-234b7ef6-84bb-44a4-bfd9-ab227c956703.PNG)
 
 - 너무 컨텍스트가 많은것 같은데 이래도 괜찮은지 모르겠다.
 - ☑Context2-1, Context2-2
@@ -129,6 +129,7 @@ interface Options {
   - 2-1은 계속 변화하는 데이터. `Fetch Data`에 따라 MIN, MAX값이 달라진다.
   - 2-2는 `Check in`과 `Check out`데이터에 따라 `Fetch Data`가 결정되면 더 이상 바뀌지 않는 `Read Only Data`이다.
   - 만약, 체크인, 체크아웃이 둘 다 `null`이라면, 둘 다 오늘날짜로 선택된다.
+  - ☑ 컨텍스트 데이터 계속 추가중.
 
 - ☑Context3
   - 어떤 인원을 선택하든 어른 1명은 무조건 포함된다.

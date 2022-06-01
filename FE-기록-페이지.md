@@ -85,14 +85,17 @@ interface PickedDateUnits {
 - ### 설계
 ![img](https://user-images.githubusercontent.com/79135734/170981486-a3cee290-198f-4203-b33a-19c0d3454345.png)
 - 시작점에 따라 `offset`을 설정하여 기존 좌표에서 빼주기
-- 단위가 너무 크기 때문에, `scale down`을 위한 `factor`추가 (1000으로 생각중)
+- 단위가 너무 크기 때문에, `scale down`을 위한 `factor`추가 (0.001으로 생각중)
 - ☑ `fetch`로 데이터를 받는다 ->  
 ☑ 정렬된 데이터가 아니라면 정렬 (백엔드에서 정렬해주면 이 과정 생략) ->  
-☑ 해당 배열을 인덱싱으로 접근하여 `data[0].x * factor`값과 `data[length-1].x * factor`값을 얻은 뒤 차이만큼을 캔버스의 `width`로 설정한다. `offset`은 `data[0].x * factor`값이 될 것이다. ->  
-☑ 해당 배열을 `map`으로 순회하며 `{ x: data[i].x * factor - offset, y: CANVAS_HEIGHT - data[i].y }`으로 매핑한 배열을 얻음 ->  
+☑ 해당 배열을 인덱싱으로 접근하여 `data[0].x * factor`값과 `data[length-1].x * factor`값을 얻은 뒤 차이만큼을 캔버스의 `width`로 설정한다. `offset`은 `data[0].x`값이 될 것이다. ->  
+☑ 해당 배열을 `map`으로 순회하며 `{ x: (data[i].x - offset) * factor, y: CANVAS_HEIGHT - data[i].y }`으로 매핑한 배열을 얻음 ->  
 ☑ 캔버스에 그림 = Draw함수 호출 (Draw 내부에서 좌표값을 조절하지 않음. 무조건 정규화 이후에 데이터 넘겨주기) ->  
 ☑ `input`값의 최소, 최대 설정 ->  
-☑ `input`의 실제값은 역으로 `(inputValue + offset) / factor`로 구한다.
+☑ `input`의 실제값은 역으로 `(inputValue / factor) + offset`로 구한다.
+
+--- 추가 ---
+☑ 원래는 (inputValue * factor) - offset을 하려고 했는데(이 때 offset은 첫번째 데이터의 price * factor), (소수 - 소수)연산이 정밀도 문제로 뒷자리가 매우 많이 생겨 데이터 처리에 불편함이 생김 -> offset을 처음에 들어오는 데이터 그대로인 "정수값"으로 설정하고, 먼저 정수를 빼준 뒤 factor를 곱해주면, 모든 데이터의 소숫점 아래 자리수가 전부 최대 `n`자리로 통일된다. (`n`은 `factor`에 따라 다르다.)
 
 - draw 함수의 인터페이스
 ```typescript

@@ -83,7 +83,7 @@ Database : MySQL
 
 ### 프로젝트 아키텍처
 
-+ ![image](https://user-images.githubusercontent.com/82401504/171735757-60b834d5-c405-4aaf-bf01-90d6629fa1de.png)
++ ![image](https://user-images.githubusercontent.com/82401504/171793962-6ec7f82a-1fa0-4e57-96a3-e4662d15a4cd.png)
 
 ---
 

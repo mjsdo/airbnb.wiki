@@ -120,6 +120,10 @@ interface Options {
 
 <br />
 
+![PricePicker](https://user-images.githubusercontent.com/79135734/171773273-a19d7d91-48c4-40a5-b521-2258917773c3.gif)
+
+<br />
+
 ## ✅검색바가 사용하는 컨텍스트
 ![context](https://user-images.githubusercontent.com/79135734/171509674-234b7ef6-84bb-44a4-bfd9-ab227c956703.PNG)
 

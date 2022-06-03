@@ -120,7 +120,18 @@ interface Options {
 
 <br />
 
+## ✅`Price Picker`
+- 구조  
+
+![Price Picker 구조](https://user-images.githubusercontent.com/79135734/171794059-52fb4960-8c0f-45cb-b6a7-3097495077ff.PNG)  
+
+- ### 설계
+
+
+- ### 구현 결과
+
 ![PricePicker](https://user-images.githubusercontent.com/79135734/171773273-a19d7d91-48c4-40a5-b521-2258917773c3.gif)
+
 
 <br />
 

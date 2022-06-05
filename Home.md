@@ -83,9 +83,9 @@ Database : MySQL
 
 ### 프로젝트 아키텍처
 
-+ ![image](https://user-images.githubusercontent.com/82401504/171793962-6ec7f82a-1fa0-4e57-96a3-e4662d15a4cd.png)
+> ![image](https://user-images.githubusercontent.com/82401504/171793962-6ec7f82a-1fa0-4e57-96a3-e4662d15a4cd.png)
 
 ---
 
 ### ⭐ 데이터 베이스 ERD
-> ![image](https://user-images.githubusercontent.com/82401504/172059828-e07aebf7-4094-4cfa-9e52-cf9aade52492.png)
+> <img src="https://user-images.githubusercontent.com/82401504/172059828-e07aebf7-4094-4cfa-9e52-cf9aade52492.png" hegiht="400" width="700">

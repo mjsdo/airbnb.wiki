@@ -65,7 +65,7 @@ Project Build Tool : Gradle
 Spring Boot : 2.7.0 Version
 Language : Java 11
 Packaging : Jar
-Dependencies : Spring Web, Spring Data JPA, Lombok, MySQL Driver, Spring Boot DevTools
+Dependencies: Spring Web, Spring Data JPA, hibernate spatial, MySQL Driver, jjwt-api, redis, Lombok, Spring Boot DevTools
 IDE : IntelliJ
 Database : MySQL
 ```

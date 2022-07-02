@@ -75,7 +75,7 @@ Database : MySQL
 
 ### 🛠 백엔드 관련 문서
 
-+ <a href="https://near-snipe-0de.notion.site/API-Description-094e9cd17eaa4c3d89e8c9966fd6d8a5">API 명세서 확인하기(클릭)</a><br/>
++ <a href="https://near-snipe-0de.notion.site/API-Description-7d6ee462c1f941c38ba350a92b71c382">API 명세서 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
 
 ---
